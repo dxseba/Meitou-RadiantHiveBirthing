@@ -1,0 +1,16 @@
+RadiantHiveBirthing 1.1.0 - MeitouClient 0.59.2
+- Synchronize Radiant Hive births in shared co-op. Tested with a Radiant Soldier. The server checks squad control and handles spawning and costs. Automatic character editing stays in single-player to avoid pausing the server. Update server and clients together. Separate clans are unsupported.
+
+RadiantHiveBirthing 1.0.1 - MeitouClient 0.59.2
+- Increase starting hunger reserves for robotic newborns in this hive expansion.
+
+MeitouRadiantHiveBirthing - MeitouClient 0.37.0
+Rebuilt for MeitouClient 0.37.0 and updated the minimum client version. Updated source.zip.
+
+MeitouRadiantHiveBirthing - MeitouClient 0.29.0
+Rebuilt for MeitouClient 0.29.0 and updated the minimum client version. Updated source.zip.
+
+Radiant Primordial Hive Queen Birthing — MeitouClient 0.28.1
+Rebuilt MeitouRadiantHiveBirthing.dll for MeitouClient 0.28.1. Requires 0.28.1 or later. Included the C# project and build instructions in source.zip.
+
+This update was prepared with assistance from OpenAI Codex (GPT-6).
